@@ -118,8 +118,6 @@ export function hasDirectContact(contact: ContactLinks): boolean {
 export interface WhatsAppMessageParams {
   /** Public display name, e.g. "Anna". */
   name: string;
-  /** Editor-only internal ID, e.g. "HK015" — never shown on the page itself. */
-  internalId: string;
 }
 
 /**
@@ -130,8 +128,8 @@ export interface WhatsAppMessageParams {
  * before hitting send.
  */
 const WHATSAPP_MESSAGE_BY_LOCALE: Record<LocaleId, (params: WhatsAppMessageParams) => string> = {
-  en: ({ name, internalId }) => `Hi! I'm interested in ${name} — ${internalId}.`,
-  "zh-Hant-HK": ({ name, internalId }) => `你好，我對 ${name}（${internalId}）有興趣。`,
+  en: ({ name }) => `Hi! I'm interested in ${name}.`,
+  "zh-Hant-HK": ({ name }) => `你好，我對 ${name} 有興趣。`,
 };
 
 export function buildWhatsAppMessage(locale: LocaleId, params: WhatsAppMessageParams): string {

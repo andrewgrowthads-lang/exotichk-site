@@ -269,7 +269,7 @@ export async function loadProfilePage(
     contact: {
       ...contact,
       whatsappUrl: contact.whatsappUrl
-        ? buildWhatsAppUrl(contact.whatsappUrl, locale, { name: profile.displayName, internalId: profile.internalName })
+        ? buildWhatsAppUrl(contact.whatsappUrl, locale, { name: profile.displayName })
         : undefined,
     },
     alternates: localeAlternates((l) => profilePath(countrySlug, profile.slug, l), visibleLocales),
