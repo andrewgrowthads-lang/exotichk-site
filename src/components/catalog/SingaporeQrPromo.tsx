@@ -9,8 +9,8 @@ const COUNTRY_QR = {
   },
   singapore: {
     title: "Singapore",
-    handle: "@SPLUSSG",
-    href: "https://t.me/SPLUSSG",
+    handle: "@EHKMAIN",
+    href: "https://t.me/EHKMAIN",
     image: "/qr/singapore-telegram.webp",
   },
 } as const;
@@ -29,8 +29,8 @@ export function CountryTelegramQrPromo({ countrySlug }: { countrySlug: string })
     >
       <Image
         src={promo.image}
-        width={460}
-        height={490}
+        width={973}
+        height={1024}
         sizes="(min-width: 1024px) 336px, 272px"
         alt={`Telegram QR code for ${promo.title}`}
         unoptimized
