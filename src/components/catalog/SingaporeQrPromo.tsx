@@ -3,8 +3,8 @@ import Image from "next/image";
 const COUNTRY_QR = {
   "hong-kong": {
     title: "Hong Kong",
-    handle: "@EXOTICHK",
-    href: "https://t.me/EXOTICHK",
+    handle: "Telegram",
+    href: "https://t.me/+bGnF9SBNalJhOTMy",
     image: "/qr/hong-kong-telegram.webp",
   },
   singapore: {
