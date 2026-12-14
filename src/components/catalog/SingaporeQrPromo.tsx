@@ -9,8 +9,8 @@ const COUNTRY_QR = {
   },
   singapore: {
     title: "Singapore",
-    handle: "@SSSINGAPURE",
-    href: "https://t.me/SSSINGAPURE",
+    handle: "Telegram",
+    href: "https://t.me/+Vctnp1Z8_yk3YTk6",
     image: "/qr/singapore-telegram.webp",
   },
 } as const;
