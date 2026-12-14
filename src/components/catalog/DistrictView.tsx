@@ -5,6 +5,7 @@ import { pickLocalizedText } from "@/lib/localize";
 import { CatalogHero } from "@/components/catalog/CatalogHero";
 import { DistrictChips } from "@/components/catalog/DistrictChips";
 import { ProfileGrid } from "@/components/catalog/ProfileGrid";
+import { CountryTelegramQrPromo } from "@/components/catalog/SingaporeQrPromo";
 import { PageShell } from "@/components/layout/PageShell";
 import { JsonLd, breadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { absoluteUrl, countryPath, districtPath, homePath } from "@/lib/urls";
@@ -48,6 +49,7 @@ export function DistrictView({
         locationAs="p"
         contextAs="h1"
         countrySlug={country.slug}
+        headingAside={<CountryTelegramQrPromo countrySlug={country.slug} />}
       >
         <DistrictChips
           countrySlug={country.slug}
